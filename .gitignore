@@ -1,0 +1,47 @@
+cat > .gitignore <<'EOF'
+# macOS
+.DS_Store
+**/.DS_Store
+~$*
+**/~$*
+
+# Flutter generated files
+.dart_tool/
+**/.dart_tool/
+build/
+**/build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# Python environments and cache
+venv/
+**/venv/
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# IDE generated files
+.idea/
+**/.idea/
+
+# Android generated files
+.gradle/
+**/.gradle/
+local.properties
+**/local.properties
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+key.properties
+**/key.properties
+*.jks
+*.keystore
+
+# Logs
+*.log
+EOF

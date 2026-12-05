@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "826591385358",
+    "project_id": "handwritten-app",
+    "storage_bucket": "handwritten-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826591385358:android:156373734c584c993a695f",
+        "android_client_info": {
+          "package_name": "com.example.handwritten_digit_recognition"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5MKpaitNjn0j79161I75eem7iElh9-ps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
