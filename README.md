@@ -206,3 +206,4 @@ Classifies a handwritten digit image.
 - **Cloud Services**: Firebase Core, Firebase Auth, Cloud Firestore, Firebase App Check
 - **Backend API**: Python, Flask, Flask-CORS
 - **Machine Learning**: TensorFlow / Keras, NumPy, Pillow, scikit-learn (MNIST dataset)
+# Handwritten-Digit-Recognition
